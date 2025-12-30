@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- LOGIN PAGE -->
+<div class="container" id="loginPage">
+    <h2>Login</h2>
+    <input type="text" placeholder="User ID">
+    <input type="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+</div>
+
+<!-- BOOK LIST PAGE -->
+<div class="container hidden" id="bookListPage">
+    <h2>Book List</h2>
+
+    <div id="bookList">
+        <p>
+            <b>Java Programming</b>  
+            <button onclick="showIssueReturn()">Issue / Return</button>
+        </p>
+        <p>
+            <b>Python Basics</b>  
+            <button onclick="showIssueReturn()">Issue / Return</button>
+        </p>
+    </div>
+
+    <button onclick="logout()">Logout</button>
+</div>
+
+<!-- ISSUE / RETURN PAGE -->
+<div class="container hidden" id="issueReturnPage">
+    <h2>Issue / Return Book</h2>
+
+    <input type="text" placeholder="Book Name">
+    <select>
+        <option>Issue Book</option>
+        <option>Return Book</option>
+    </select>
+
+    <button onclick="submitIssueReturn()">Submit</button>
+    <button onclick="showBooks()">Back</button>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
